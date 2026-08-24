@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Bushra 👋
 
-<!--
-**bushrasaeed2-gif/bushrasaeed2-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Full Stack Web Developer
 
-Here are some ideas to get you started:
+I'm a web development learner interested in building responsive and user-friendly websites and web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+
+* HTML
+* CSS
+* JavaScript
+* PHP
+* MySQL
+* Git & GitHub
+* Bootstrap
+
+### 🌱 Currently Learning
+
+* Full Stack Web Development
+* Backend Development with PHP
+* Database Management with MySQL
+* Git & GitHub
+
+### 🎯 Career Goal
+
+I'm looking for a **Full Stack Web Development Internship** where I can improve my skills, work on real-world projects, and gain practical experience.
+
+### 📂 Projects
+
+Projects will be added here as I continue building and learning.
+
+### 📫 Connect With Me
+
+* GitHub: @bushrasaeed2-gif
+* Email: [bushrasaeedahmed2@gmail.com](mailto:bushrasaeedahmed2@gmail.com)
+
+
